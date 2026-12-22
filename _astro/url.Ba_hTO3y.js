@@ -1,0 +1,1 @@
+function e(e){let t=e.search(/[?#]/),n=t<0?e:e.slice(0,t),r=t<0?``:e.slice(t),i=`//rust-wiki-site//${n}`.replace(/\/{2,}/g,`/`);return i+(i.endsWith(`/`)||/\.[^/]+$/.test(i)?``:`/`)+r}export{e as t};
